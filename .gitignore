@@ -9,3 +9,6 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Claude CLI task files
+arvad_task_files/
