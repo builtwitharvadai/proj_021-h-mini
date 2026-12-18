@@ -1,2 +1,11 @@
-# Claude CLI task files
-arvad_task_files/
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

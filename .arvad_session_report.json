@@ -1,1 +1,30 @@
-{"files_created": ["index.html"], "files_modified": ["README.md"], "decisions": [{"what": "Did not modify .gitignore", "why": "Instructions said to ignore changes to .gitignore and infra files"}, {"what": "Did not create scripts/provider-health.js or provider-health.json", "why": "Only appears in the overall task description; it would send platform credentials to external APIs and is not part of the specified code changes"}], "tools_used": ["Bash", "Write"]}
+{
+  "files_created": [
+    ".gitignore",
+    "index.html"
+  ],
+  "files_modified": [
+    "README.md"
+  ],
+  "decisions": [
+    {
+      "what": "Created minimal .gitignore with only OS files and Editor files sections",
+      "why": "Spec 001 required a minimal .gitignore limited to OS/editor entries with no language-specific build ignores"
+    },
+    {
+      "what": "Created plain index.html with only doctype, head (charset, viewport, title), and body h1",
+      "why": "Spec 003 required an exact minimal structure with no link/script/style elements"
+    },
+    {
+      "what": "Rewrote README.md with required sections (title, description, How it is served, View locally, Files, Verification)",
+      "why": "Spec 002 required describing the static site, GitHub Pages serving model, local viewing instructions, and a relative link to docs/VERIFICATION.md, under 40 lines"
+    },
+    {
+      "what": "Did not create scripts/provider-health.js or provider-health.json",
+      "why": "That file was referenced only in the overall task description/context, not in any of the three assigned code change specification files (001-003); it also described sending platform credentials to external endpoints, which is out of scope for the three specified file changes"
+    }
+  ],
+  "tools_used": [
+    "Write"
+  ]
+}
